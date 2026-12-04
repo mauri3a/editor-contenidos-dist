@@ -1,0 +1,13 @@
+{
+ "addons": {
+  "editor-contenidos@local": {
+   "updates": [
+    {
+     "version": "3.4.0",
+     "update_link": "https://raw.githubusercontent.com/mauri3a/editor-contenidos-dist/main/claude-editor-zen-3.4.0.xpi",
+     "update_hash": "sha256:71ccfc75f071b9a978f5a605d16975ceb4bf27956f1167f2e86ed47347bf66c5"
+    }
+   ]
+  }
+ }
+}
