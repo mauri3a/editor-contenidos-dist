@@ -1,19 +1,6 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="es"><head><meta charset="utf-8">
 <title>Editor de contenidos</title>
-<style>
-body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0f0f0f;color:#edeef0;font:15px/1.6 'Segoe UI',system-ui,sans-serif}
-main{width:min(560px,92vw);background:#1a1a1a;border:1px solid #1f2937;border-radius:12px;padding:32px 34px}
-h1{margin:0 0 6px;font-size:22px}p{margin:0 0 18px;color:#b0b4ba}
-a.b{display:block;margin:12px 0;padding:14px 18px;border-radius:10px;text-decoration:none;font-weight:600;color:#fff;background:#2563eb}
-a.s{background:#1f2937;color:#e5e7eb}small{display:block;margin-top:18px;color:#6b7280;font-size:13px}
-</style></head><body><main>
-<h1>Editor de contenidos</h1>
-<p>Versión <span id="v">—</span></p>
-<a class="b" href="claude-editor-zen.xpi">Instalar en Zen / Firefox</a>
-<a class="b s" href="editor-contenidos.html">Abrir el lector EPUB</a>
-<a class="b s" href="claude-editor-chrome.zip">Descargar para Chrome / Edge (.zip)</a>
-<small>Zen: la primera vez, en <code>about:config</code> pon <code>xpinstall.signatures.required</code> en <b>false</b>. Después se actualiza sola.</small>
-</main>
-<script>fetch('updates.json').then(r=>r.json()).then(j=>{document.getElementById('v').textContent=j.addons['editor-contenidos@local'].updates[0].version}).catch(()=>{})</script>
-</body></html>
+<meta http-equiv="refresh" content="0;url=editor-contenidos.html">
+<script>location.replace('editor-contenidos.html'+location.hash)</script>
+</head><body><a href="editor-contenidos.html">Abrir el lector</a></body></html>
